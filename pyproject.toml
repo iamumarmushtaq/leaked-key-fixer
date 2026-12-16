@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leaked-key-fixer"
+version = "0.1.0"
+description = "You leaked an API key. Find it, then get exact steps to revoke it, check for misuse, and scrub it from git history."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["secrets", "leaked-keys", "incident-response", "git", "api-keys", "security"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/leaked-key-fixer"
+
+[project.scripts]
+leaked-key-fixer = "leaked_key_fixer:main"
+
+[tool.setuptools]
+py-modules = ["leaked_key_fixer"]
